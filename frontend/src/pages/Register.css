@@ -1,0 +1,128 @@
+/* Register.css */
+
+/* Full screen background */
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6b0f9c, #2c3e91);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Optional background bubbles */
+.register-page .bubble {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.25;
+  animation: pulse 6s infinite alternate;
+}
+
+.register-page .bubble1 {
+  width: 16rem;
+  height: 16rem;
+  background-color: #ff6fb5;
+  top: 2rem;
+  left: 2rem;
+}
+
+.register-page .bubble2 {
+  width: 22rem;
+  height: 22rem;
+  background-color: #42caff;
+  bottom: 2rem;
+  right: 2rem;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Glassmorphic card */
+.register-card {
+  position: relative;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 2rem;
+  padding: 3rem;
+  width: 24rem;
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* Inputs */
+.register-card input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 1rem;
+  color: white;
+  outline: none;
+}
+
+.register-card input::placeholder {
+  color: #d1d1d1;
+}
+
+/* Button */
+.register-card button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #9b59b6;
+  color: black;
+}
+
+.register-card button:hover {
+  background-color: #8e44ad;
+  transform: scale(1.05);
+}
+
+.register-card button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+/* Message */
+.register-card .message {
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+.register-card .message.success {
+  color: #9fff9f;
+}
+
+.register-card .message.error {
+  color: #ff7f7f;
+}
+
+/* Login link */
+.register-card .login-link {
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  color: #d1d1d1;
+}
+
+.register-card .login-link a {
+  color: #d291ff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.register-card .login-link a:hover {
+  text-decoration: underline;
+}
